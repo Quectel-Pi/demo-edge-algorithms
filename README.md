@@ -20,6 +20,8 @@ This repository is dedicated to AI edge-algorithm demos for Quectel Pi. It provi
 | [`asr_project`](asr_project/README.md) | Speech Recognition | Real-time streaming speech recognition; displays recognized Chinese characters in real time. |
 | [`kws_project`](kws_project/README.md) | Keyword Spotting | Streaming wake-word detection; supports multiple editable wake words; keeps a history of wake-ups. |
 | [`tts_project`](tts_project/README.md) | Speech Synthesis | Chinese speech synthesis from input text; output through the speaker; supports WAV export. |
+| [`DMS_Driver_Monitor`](DMS_Driver_Monitor/README.md) | Driver Monitoring System | Real-time monitoring of driver posture, alerts in hazardous states, with a 24-hour alert history retained. |
+
 
 Follow the README in each demo directory for its device setup, SDK requirements, build, and run instructions. SDKs, proprietary runtime libraries, models, and device authorization materials are not included in this repository. Obtain them through authorized channels, and do not commit authorization data or sensitive biometric data.
 

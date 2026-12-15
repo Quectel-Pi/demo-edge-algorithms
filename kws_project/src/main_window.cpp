@@ -1354,8 +1354,9 @@ void MainWindow::onGainChanged(int value) {
 
 void MainWindow::refreshWakeLabelText() {
     if (!wakeLabelText_) return;
-    QStringList words = wakeWordsChinese_;
-    if (words.isEmpty()) words = wakeLabels_;
+    // UI 统一显示拼音标签（如 XIAOYUANTONGXUE），中文仅保留在编辑对话框/提示中
+    QStringList words = wakeLabels_;
+    if (words.isEmpty()) words = wakeWordsChinese_;
     if (words.isEmpty()) words << cfg_.wakeLabel;
     showWakeLabel(words, QStringLiteral("#ffffff"));
     wakeLabelText_->setToolTip(words.size() > 1

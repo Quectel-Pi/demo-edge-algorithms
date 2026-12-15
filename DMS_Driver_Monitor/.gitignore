@@ -1,0 +1,7 @@
+/.env
+/build/
+/\.runtime/
+/toolchains/
+/sdk/
+*.jpg
+*.mp4
